@@ -73,10 +73,9 @@ def check_password(password):
 
 st.set_page_config(
     page_title="Password Strength Checker",
-    page_icon="🔐"
 )
 
-st.title("🔐 Password Strength Checker")
+st.title("Password Strength Checker")
 st.write("Evaluate password strength and receive security recommendations.")
 
 st.info(
