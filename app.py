@@ -63,8 +63,7 @@ st.info(
 )
 
 password = st.text_input(
-    "Enter a sample password, don't use a real one",
-    type="password"
+    "Enter a sample password, don't use a real one"
 )
 
 if st.button("Check Password"):
